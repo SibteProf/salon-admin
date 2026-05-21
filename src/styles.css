@@ -77,6 +77,17 @@ button.danger {
   min-width: 280px;
 }
 
+.session {
+  color: #574235;
+  font-size: 13px;
+}
+
+.search {
+  width: 100%;
+  margin: 8px 0 16px;
+  background: white;
+}
+
 .notice,
 .error {
   padding: 14px 16px;
